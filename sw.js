@@ -1,21 +1,23 @@
 const prefix = "ascend-" + self.registration.scope,
-  cache = prefix + "-1";
+  cache = prefix + "-2";
 self.addEventListener("install", (e) =>
   e.waitUntil(
     caches
       .open(cache)
       .then((c) =>
-        c.addAll([
-          "./",
-          "index.html",
-          "style.css",
-          "app.js",
-          "art.js",
-          "manifest.webmanifest",
-          "180.png",
-          "192.png",
-          "512.png",
-        ]),
+        c.addAll(
+          [
+            "./",
+            "index.html",
+            "style.css",
+            "app.js",
+            "art.js",
+            "manifest.webmanifest",
+            "180.png",
+            "192.png",
+            "512.png",
+          ].map((url) => new Request(url, { cache: "reload" })),
+        ),
       )
       .then(() => self.skipWaiting()),
   ),

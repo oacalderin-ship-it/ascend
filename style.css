@@ -408,3 +408,73 @@ dialog {
     font-size: 26px;
   }
 }
+.trail {
+  background: linear-gradient(100deg, #322841, #252139);
+  border: 1px solid #896041;
+}
+.compact {
+  min-height: 50px;
+  padding: 10px;
+  font-size: 14px;
+}
+.compact small {
+  min-width: 40px;
+}
+.trail .meter {
+  height: 5px;
+}
+.digits {
+  font-size: 58px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.chart {
+  display: flex;
+  align-items: end;
+  justify-content: space-around;
+  text-align: center;
+  font-size: 12px;
+  margin-top: 12px;
+}
+.chart i {
+  display: block;
+  width: 25px;
+  background: linear-gradient(#ffca59, #d35e80);
+  border-radius: 6px;
+  margin: 4px auto;
+}
+.arrow {
+  font-size: 24px;
+  padding: 8px 18px;
+}
+summary {
+  margin: 12px 0;
+  cursor: pointer;
+  color: #d2baff;
+}
+header em {
+  letter-spacing: 0;
+}
+dialog .grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+dialog .line h2 {
+  overflow-wrap: anywhere;
+}
+.tile {
+  overflow-wrap: anywhere;
+}
+dialog button {
+  white-space: normal;
+}
+@media (max-width: 370px) {
+  header strong {
+    font-size: 15px;
+  }
+  .tile {
+    gap: 6px;
+  }
+  .grid button {
+    padding: 12px 6px;
+  }
+}
